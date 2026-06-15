@@ -1,0 +1,6 @@
+{
+  "name": "NayePankh Volunteer Registration",
+  "description": "Professional Volunteer Registration & Management System for NayePankh Foundation, featuring full-stack Express API, administrative dashboard, filters, responsive form validation, and dark mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
